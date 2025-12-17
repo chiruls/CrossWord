@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="CrosswordGame.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:CrosswordGame"
+             Title="Crossword Game">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="10">
+            
+            <!-- Title -->
+            <Label Text="Crossword Puzzle" 
+                   FontSize="24" 
+                   HorizontalOptions="Center" 
+                   Margin="0,20,0,10"/>
+            
+            <!-- Crossword Grid Container -->
+            <Frame BackgroundColor="White" 
+                   BorderColor="Gray" 
+                   CornerRadius="5" 
+                   Padding="5">
+                
+                <Grid x:Name="CrosswordGrid" 
+                      ColumnDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+                      RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+                      HorizontalOptions="Center"
+                      VerticalOptions="Center">
+                    <!-- Dynamic grid will be populated in code-behind -->
+                </Grid>
+                
+            </Frame>
+            
+            <!-- Clues Section -->
+            <Frame BackgroundColor="LightBlue" 
+                   BorderColor="DarkBlue" 
+                   CornerRadius="5" 
+                   Padding="10"
+                   Margin="0,10,0,0">
+                
+                <StackLayout>
+                    <Label Text="Across Clues:" FontAttributes="Bold" FontSize="16"/>
+                    <CollectionView x:Name="AcrossCluesList" HeightRequest="100">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding ClueText}" 
+                                       Padding="5"/>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                    
+                    <Label Text="Down Clues:" FontAttributes="Bold" FontSize="16" Margin="0,10,0,0"/>
+                    <CollectionView x:Name="DownCluesList" HeightRequest="100">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Label Text="{Binding ClueText}" 
+                                       Padding="5"/>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+                </StackLayout>
+                
+            </Frame>
+            
+            <!-- Controls -->
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="10" Margin="0,10,0,0">
+                <Button Text="Load Puzzle" 
+                        Clicked="OnLoadPuzzleClicked"
+                        BackgroundColor="Green"
+                        TextColor="White"/>
+                <Button Text="Check Answer" 
+                        Clicked="OnCheckAnswerClicked"
+                        BackgroundColor="Orange"
+                        TextColor="White"/>
+                <Button Text="Clear" 
+                        Clicked="OnClearClicked"
+                        BackgroundColor="Red"
+                        TextColor="White"/>
+            </HorizontalStackLayout>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
