@@ -1,0 +1,88 @@
+{
+  "Width": 10,
+  "Height": 10,
+  "Grid": [
+    ["C", "A", "T", "S", " ", "D", "O", "G", " ", " "],
+    ["R", " ", " ", " ", " ", "O", " ", " ", " ", " "],
+    ["O", " ", "B", "I", "R", "D", " ", " ", " ", " "],
+    ["S", " ", " ", " ", " ", "G", " ", " ", " ", " "],
+    [" ", " ", "D", "U", "C", "K", " ", " ", " ", " "],
+    ["H", "O", "R", "S", "E", " ", " ", " ", " ", " "],
+    ["E", " ", " ", " ", " ", " ", " ", " ", " ", " "],
+    ["L", " ", " ", " ", " ", " ", " ", " ", " ", " "],
+    ["L", " ", " ", " ", " ", " ", " ", " ", " ", " "],
+    ["O", " ", " ", " ", " ", " ", " ", " ", " ", " "]
+  ],
+  "Clues": [
+    {
+      "Id": 1,
+      "Direction": "Across",
+      "Position": { "X": 0, "Y": 0 },
+      "ClueText": "Feline animals",
+      "Answer": "CATS"
+    },
+    {
+      "Id": 2,
+      "Direction": "Across",
+      "Position": { "X": 5, "Y": 0 },
+      "ClueText": "Man's best friend",
+      "Answer": "DOG"
+    },
+    {
+      "Id": 3,
+      "Direction": "Across",
+      "Position": { "X": 2, "Y": 2 },
+      "ClueText": "Animal that flies",
+      "Answer": "BIRD"
+    },
+    {
+      "Id": 4,
+      "Direction": "Across",
+      "Position": { "X": 2, "Y": 4 },
+      "ClueText": "Animal that quacks",
+      "Answer": "DUCK"
+    },
+    {
+      "Id": 5,
+      "Direction": "Across",
+      "Position": { "X": 0, "Y": 5 },
+      "ClueText": "Farm animal that neighs",
+      "Answer": "HORSE"
+    },
+    {
+      "Id": 6,
+      "Direction": "Down",
+      "Position": { "X": 0, "Y": 0 },
+      "ClueText": "Sea creature",
+      "Answer": "CRAB"
+    },
+    {
+      "Id": 7,
+      "Direction": "Down",
+      "Position": { "X": 1, "Y": 0 },
+      "ClueText": "Large marine mammal",
+      "Answer": "WHALE"
+    },
+    {
+      "Id": 8,
+      "Direction": "Down",
+      "Position": { "X": 3, "Y": 0 },
+      "ClueText": "Fast cat",
+      "Answer": "CHEETAH"
+    },
+    {
+      "Id": 9,
+      "Direction": "Down",
+      "Position": { "X": 4, "Y": 0 },
+      "ClueText": "King of jungle",
+      "Answer": "LION"
+    },
+    {
+      "Id": 10,
+      "Direction": "Down",
+      "Position": { "X": 5, "Y": 1 },
+      "ClueText": "Pet animal",
+      "Answer": "DOG"
+    }
+  ]
+}

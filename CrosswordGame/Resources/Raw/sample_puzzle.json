@@ -1,0 +1,27 @@
+{
+  "Width": 5,
+  "Height": 5,
+  "Grid": [
+    ["C", "A", "T", "", ""],
+    ["A", "", "", "", ""],
+    ["T", "", "", "", ""],
+    ["", "", "", "", ""],
+    ["", "", "", "", ""]
+  ],
+  "Clues": [
+    {
+      "Id": 1,
+      "Direction": "Across",
+      "Position": { "X": 0, "Y": 0 },
+      "ClueText": "Feline animal",
+      "Answer": "CAT"
+    },
+    {
+      "Id": 2,
+      "Direction": "Down",
+      "Position": { "X": 0, "Y": 0 },
+      "ClueText": "Large feline",
+      "Answer": "CAT"
+    }
+  ]
+}
